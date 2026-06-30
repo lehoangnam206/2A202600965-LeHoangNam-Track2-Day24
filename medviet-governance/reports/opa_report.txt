@@ -1,0 +1,4 @@
+﻿OPA command not found on this machine, so local opa eval was not executed.
+Policy file completed at policies/opa_policy.rego.
+Recommended command after installing OPA:
+echo '{"user":{"role":"ml_engineer"},"resource":"production_data","action":"delete"}' | opa eval -d policies/opa_policy.rego -I "data.medviet.data_access.allow"

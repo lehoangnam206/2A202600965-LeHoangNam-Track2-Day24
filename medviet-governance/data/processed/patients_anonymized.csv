@@ -1,0 +1,201 @@
+patient_id,ho_ten,cccd,so_dien_thoai,email,dia_chi,benh,ket_qua_xet_nghiem,bac_si_phu_trach,ngay_kham,nam_sinh
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,Cô Thảo Trần,967689051428,0756375097,janepham@example.com,"79 Dương Số, JaneXã, 545646",Huyết áp cao,8.23,Chị Thành Lê,31/01/2026,1954
+562b0f79-c374-49ee-b50b-ea63371ecd7b,Nhật Lê,842061146693,0375357689,hdang@example.com,"15 Nguyễn Tổ, JanePhường, 535621",Tim mạch,11.18,An Bùi,18/06/2026,1948
+7412b293-4729-4739-a14f-f3d719db3ad0,Châu Hoàng,979227133569,0360592391,phamjane@example.net,"00 Vũ Dãy, JohnThị xã, 238668",Khỏe mạnh,9.33,Hồng Phạm,20/06/2026,1964
+a7cad415-366e-416f-908e-bad7b7c93acf,Nhật Mai,386269914958,0549644429,jane45@example.com,"95 Hoàng Số, Quận JaneThị xã, 813095",Khỏe mạnh,7.33,Quang Đức Trần,26/04/2026,1971
+988c24c9-61b1-4d22-a280-1c4510435a10,Quang Dương,403311600857,0934607018,phamjohn@example.com,"0 Jane Hẻm, Thành phố JohnQuận, 993185",Tim mạch,10.2,Kim Bảo Hoàng,05/04/2026,1951
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,Chi Dương,781057011211,0313423170,janebui@example.com,"0 John Đường, JaneThành phố, 187994",Khỏe mạnh,6.64,Quý cô Thảo Bùi,27/03/2026,1968
+1efa2197-7394-488f-847f-d9b4e64d1bcb,An Vũ,365103682203,0338746043,spham@example.org,"0 Nguyễn Làng, JohnPhường, 355681",Khỏe mạnh,5.76,Hương Lê,06/02/2026,1938
+6e595ed3-a8b3-47fa-98d0-752b1825bc54,Quý cô Thành Nguyễn,940560604812,0824527341,jane74@example.com,"901 Jane Đường, Thị xã JohnThành phố, 400046",Khỏe mạnh,10.75,An Hải Hoàng,12/06/2026,1942
+ed2662e9-17e0-41b7-b810-238303c72ba8,Quang Quang Dương,260422916385,0343120331,hoangjohn@example.org,"40 John Ngõ, Quận JohnThị xã, 220160",Tiểu đường,10.43,Ông Trung Vũ,12/01/2026,2001
+80bacd64-7a0e-4fea-958c-a9ba0cd620c2,Bà Hồng Bùi,336266049055,0562729033,ybui@example.com,"678 Dương Hẻm, Huyện JohnXã, 559068",Khỏe mạnh,11.49,Bà Mai Nguyễn,26/01/2026,1960
+750cab75-4ccc-4bc2-a53f-8a28abf3e3fc,Chị Phương Mai,289740231731,0883684299,duongjane@example.net,"644 Jane Làng, JohnPhường, 863367",Tim mạch,3.76,Bảo Đặng,31/01/2026,1949
+35ebd32d-9ad6-40ab-8821-2ddb45b89cd9,Quý ông Bảo Hoàng,379049240824,0853556843,dangjane@example.net,"5 Dương Dãy, JohnPhường, 815388",Khỏe mạnh,9.96,Phúc Phạm,25/01/2026,2001
+e623a689-5d59-4d2a-8eea-04e70ab54bde,Thảo Đặng,273840349359,0557135961,tranjohn@example.com,"04 Mai Dãy, JohnXã, 655997",Tim mạch,11.12,Anh Hoàng Nguyễn,31/01/2026,1964
+61ee411a-1bac-47a7-b386-f7a4c991603f,Nhật Trần,221091019278,0798584782,etran@example.com,"71 John Số, JaneThị xã, 382737",Khỏe mạnh,5.83,Phương Tấn Dương,23/01/2026,1965
+2db69edb-42de-4fcc-b86c-2ca2e08596db,Chị Nhật Đặng,833432093444,0560892086,maijane@example.net,"8 Jane Tổ, Quận JohnPhường, 430344",Tiểu đường,5.23,Anh Vũ,02/03/2026,1994
+6703b636-5380-4904-a88c-7015aab97e49,Hồng Phạm,445295443520,0559670674,john65@example.com,"23 Jane Khu, Thành phố JohnHuyện, 215630",Tim mạch,7.37,Chị Bảo Mai,04/06/2026,1961
+bc67f831-cbc8-4759-b5b7-8cc7e6b3c944,Chị Linh Nguyễn,145648824727,0885454796,jane02@example.com,"1 Trần Dãy, JohnPhường, 935079",Tiểu đường,6.12,Bà Xuân Nguyễn,12/02/2026,1981
+b227462c-f53d-4330-8dda-24ba2d06e8cf,Phương Quang Hoàng,665343714611,0518224915,kpham@example.com,"613 Jane Số, Thị xã JaneQuận, 219999",Khỏe mạnh,5.25,Hải Mai Bùi,05/04/2026,1952
+709b7d97-464c-44af-bd3f-3799a07295e9,Kim Đặng,121687269752,0855784040,jbui@example.com,"8 Bùi Hẻm, JaneXã, 374026",Tiểu đường,7.06,Bác Khoa Bùi,16/05/2026,1967
+c3fe0183-e172-4725-9b52-ca5805000bc6,Quý cô Thảo Mai,842834755052,0733618694,phamjane@example.org,"44 Đặng Tổ, Thành phố JaneThành phố, 124495",Tiểu đường,5.09,Vũ Hải Vũ,28/06/2026,1976
+88bc539c-9f4c-4b79-bb10-987f20ac3703,Trung Lê,183888158417,0934921117,vujane@example.org,"66 Dương Đường, JaneThị xã, 942217",Huyết áp cao,4.62,Kim Nguyễn,26/05/2026,1939
+f3b1025b-fff9-4585-8d55-7b618a175dfe,Ông Hoàng Hoàng,183794108579,0992870500,ule@example.net,"6 Jane Làng, Huyện JohnQuận, 590540",Khỏe mạnh,6.89,Bà Hà Trần,21/01/2026,1939
+4fdc6e1b-edcb-4cb6-8692-dc639424aed5,Hạnh Hoàng,537465336168,0796292504,ndang@example.net,"906 Bùi Làng, JaneQuận, 996251",Huyết áp cao,11.1,Thành Nguyễn,04/02/2026,1968
+a6846099-f729-4951-8591-31d2bbda0242,Hà Hải Dương,599676986187,0945487662,johnmai@example.com,"379 Dương Đường, JaneQuận, 636624",Tiểu đường,9.48,Linh Vũ,10/03/2026,2001
+4797b2c9-5720-4246-8223-623bcc3ebdde,Bác Hoàng Hoàng,236941784092,0951834270,dangjohn@example.com,"08 Hoàng Làng, Thị xã JohnXã, 718026",Huyết áp cao,7.62,Quý cô Dương Mai,13/03/2026,2005
+58007c02-87ea-4ff5-8db0-674679279973,Kim Hoàng,360919840555,0790139539,johnhoang@example.com,"894 Phạm Tổ, Huyện JanePhường, 167264",Khỏe mạnh,7.42,Hà Mai,03/01/2026,1997
+4639447b-2067-4dac-88bd-13d1b540b30e,Quang Vũ,987537756939,0396364568,john74@example.org,"90 Vũ Đường, Thành phố JaneThị xã, 714013",Huyết áp cao,11.32,Châu Mai Bùi,30/01/2026,1975
+f2f9e5fa-9016-4161-8fa7-01cd2631d00b,Thảo Nguyễn,252740701437,0728766799,qpham@example.org,"9 Nguyễn Dãy, Huyện JohnHuyện, 686121",Huyết áp cao,5.74,Nhiên Mai,03/02/2026,1951
+00af5b3a-2812-459a-9337-739e8d4f5d27,Bà Thành Đặng,717916373333,0974642526,john85@example.org,"766 Jane Làng, Thành phố JohnPhường, 836015",Khỏe mạnh,5.46,Dũng Phạm,12/01/2026,1939
+9854ce4e-4ebf-45c3-8ae9-b4a72a79ea68,Thảo Đặng,498156065116,0707926241,janemai@example.org,"0 John Làng, JohnXã, 786176",Huyết áp cao,4.74,Lan Trần,22/04/2026,1999
+2cd94cbb-c19a-458c-835b-1c8c0a4c9f7f,Anh Nhiên Mai,752472001749,0768286237,tranjane@example.net,"0 Phạm Ngõ, JohnThành phố, 960374",Khỏe mạnh,6.33,Quý cô Hồng Vũ,03/03/2026,1994
+f85e06a1-1dad-49b2-92c2-1221409d3602,Anh Trung Lê,621323181569,0903934264,maijohn@example.com,"73 Phạm Ngõ, Thị xã JanePhường, 498475",Tim mạch,11.74,Vi Đặng,05/06/2026,1998
+4f8d5238-288b-48b5-b5b4-53ca3d42993c,Thảo Vũ,630623087546,0992810736,johnnguyen@example.net,"546 John Đường, Quận JohnQuận, 193956",Tiểu đường,4.22,Nhiên Trần,09/04/2026,1948
+dd30de89-22f2-45f2-a11b-868dbf0d073d,Phương Đức Phạm,814107493876,0373131204,cbui@example.com,"7 Hoàng Số, JaneThị xã, 939797",Tim mạch,7.21,Bà Phương Nguyễn,09/01/2026,1981
+b489d070-7914-48a8-bea4-ff31517400f8,Chị Ngọc Hoàng,806866619938,0923583970,janeduong@example.com,"552 Lê Khu, JaneHuyện, 595535",Tiểu đường,10.95,Phúc Bùi,02/05/2026,1940
+7cea2045-c268-483e-a32f-2e63b7fddd71,Cô Hải Hoàng,949942366503,0789608682,johnvu@example.com,"48 John Ngõ, Thành phố JohnThị xã, 165494",Tim mạch,6.53,Hà Mai Bảo Phạm,20/04/2026,1967
+2b840c67-2e18-4554-8ae2-8e66ae8a7813,Bảo Mai,583809582810,0700395458,janehoang@example.com,"85 Lê Tổ, JohnXã, 255283",Khỏe mạnh,10.66,Mai Trần,14/06/2026,1968
+627b41a1-ffd6-4232-b2ff-e2944d57d880,Hải Đức Đặng,523272147577,0313253242,janele@example.org,"090 Jane Đường, Thành phố JohnQuận, 169435",Tim mạch,7.76,Yến Phạm,01/03/2026,1984
+945ef2e4-088a-43ec-b0d9-c9f8c9e26074,Mai Nguyễn,742993403354,0919132092,johnpham@example.net,"40 Đặng Đường, Quận JaneHuyện, 899404",Tiểu đường,8.92,Minh Hoàng Phạm,28/01/2026,1979
+dc322c97-39c1-4262-b76c-8edec1101266,Khoa Thế Dương,205138422301,0775461965,janetran@example.net,"90 John Hẻm, Huyện JohnXã, 811822",Huyết áp cao,6.06,Nhật Đức Nguyễn,04/05/2026,1989
+b379cb1e-e8cd-40cc-b6da-3ca0d2e82f38,Thành Nguyễn,952594837062,0932136959,johnmai@example.org,"30 John Khu, Thành phố JohnQuận, 551337",Tim mạch,3.62,Bà Thành Nguyễn,21/03/2026,1954
+08601833-479d-4cda-b396-ea37f065c817,Quý cô Vân Vũ,178059321996,0915049492,janehoang@example.net,"852 John Làng, Huyện JohnThành phố, 618898",Huyết áp cao,10.83,Ông Huy Mai,10/02/2026,1967
+dea45c19-d024-4d72-b748-967f961d33ba,Hạnh Văn Đặng,551874931904,0853918553,tranjohn@example.org,"715 John Làng, Thành phố JohnHuyện, 283432",Huyết áp cao,7.32,Hà Thế Nguyễn,13/04/2026,1935
+79eb4168-1045-46e5-bee3-eb791d181ee9,Chị Lan Trần,128857190204,0828399031,dangjohn@example.org,"91 John Ngõ, JaneThị xã, 871176",Tiểu đường,4.56,Minh Dương,25/01/2026,1950
+95da75c1-a211-40f9-9fd3-4579466772ce,Ông Huy Trần,794064225886,0335788730,jane91@example.net,"058 Hoàng Làng, JanePhường, 970995",Khỏe mạnh,5.79,Lâm Đức Phạm,14/03/2026,2004
+ec48bf55-afd3-40c4-a713-582cf41ea3ac,Bà Thảo Mai,638871770345,0300564664,abui@example.com,"555 Phạm Khu, JaneHuyện, 929321",Tiểu đường,5.28,Châu Mai,10/03/2026,1948
+36760ce5-81e5-49f6-93f2-77cc1a85910d,Ông Phúc Vũ,297334229666,0868526333,john91@example.com,"551 Jane Dãy, Huyện JohnThị xã, 937994",Huyết áp cao,6.47,Ông Nhiên Vũ,14/01/2026,1983
+f8c88fae-a217-4f84-bdb0-25ff2451e5a4,Dũng Mai Bảo Hoàng,333758325456,0912644289,tranjohn@example.org,"JaneXã, 48 Dương Khu, 260465",Huyết áp cao,11.23,Bà Vi Trần,23/02/2026,1964
+1d2324e6-8329-40b7-8143-f426372f871a,Phúc Đức Mai,912832673080,0746235852,janenguyen@example.org,"573 Phạm Tổ, JohnThị xã, 385016",Huyết áp cao,10.19,Phúc Đặng,17/05/2026,2001
+d556b37d-8f08-41ee-8011-316b3ae88926,Bảo Mai,304681869333,0863548510,dpham@example.org,"4 Trần Hẻm, JohnHuyện, 213471",Khỏe mạnh,11.61,Hải Bùi,17/02/2026,1994
+862268d1-6683-4107-96c0-44d06f887f28,Châu Lê,579661413244,0803878382,johnbui@example.com,"000 Vũ Đường, Huyện JohnHuyện, 783226",Huyết áp cao,4.19,Nhiên Lê,28/05/2026,1981
+2d5972c6-134a-4a2f-a7cf-705cc257cf73,Bảo Vũ,372685435596,0833438081,qbui@example.com,"7 John Khu, JohnXã, 366100",Tim mạch,3.94,Khoa Bùi,15/01/2026,1996
+daf481a7-fa34-42e8-9d3f-7d7ea508dc95,Hải Thị Mai,434269325740,0871547041,vujane@example.org,"69 Mai Khu, JaneThành phố, 163162",Tim mạch,11.85,Anh Phúc Hoàng,18/02/2026,2004
+707df251-fdb1-429e-b010-ed13b526b22d,Bảo Đức Phạm,960167002755,0903111740,johnduong@example.net,"5 Jane Đường, JohnHuyện, 305625",Tim mạch,8.09,Kim Quang Mai,26/01/2026,1988
+15b02530-f020-4992-b576-255e98549f22,Quý ông Quang Trần,413199946587,0587047506,mduong@example.net,"Quận JohnThị xã, 434 Vũ Số, 496262",Tiểu đường,7.2,Quang Mai Bảo Đặng,12/06/2026,1980
+09a9d1c1-86ca-46f4-a238-fe93bd17c5e8,Bà An Hoàng,186868631101,0573949544,jane23@example.net,"47 Trần Khu, JaneQuận, 340279",Tim mạch,5.25,Bảo Bảo Lê,02/03/2026,1986
+78116802-c8cc-4cfe-8f01-f944f7315749,Quý ông Hưng Trần,673066726379,0521009487,jane05@example.net,"142 Dương Khu, Quận JaneQuận, 963076",Tim mạch,4.43,Phúc Nguyễn,29/05/2026,1995
+e7c225da-7306-4588-85d5-a68d290a3abb,Hải Thị Hoàng,744746568844,0889483420,ghoang@example.net,"93 Jane Số, JohnQuận, 814186",Tiểu đường,9.51,Nhật Vũ,28/05/2026,1996
+9d8776a0-72d7-4bdd-b817-99ffb49e04cc,Bác Quang Vũ,233695302938,0835352888,dangjohn@example.net,"4 Phạm Tổ, Thành phố JohnPhường, 515239",Tim mạch,6.51,Xuân Trần,16/02/2026,1938
+6de299a1-4a90-4d0c-a4c1-73b9b7f28572,Chị Thành Đặng,601646661697,0744612237,jane19@example.org,"316 Vũ Tổ, Thành phố JohnPhường, 481257",Tiểu đường,7.77,Quang Đặng,08/03/2026,1968
+a0d572c8-a837-4e68-bba2-05ca3dba6da8,Phương Nguyễn,170809578772,0358259731,jane75@example.org,"419 Nguyễn Dãy, Quận JohnThành phố, 384251",Tim mạch,9.56,Phương Bảo Vũ,22/06/2026,1953
+4f612217-eef1-4694-90ca-e32d0aba590e,Dũng Quang Mai,143778690383,0801060922,apham@example.net,"7 Mai Dãy, JohnThành phố, 442654",Khỏe mạnh,5.55,Lâm Trí Bùi,05/06/2026,1940
+14348f62-6cac-428c-ba22-006515260718,Tú Trí Bùi,890119977541,0773308341,oduong@example.com,"93 Jane Hẻm, Quận JaneXã, 628717",Khỏe mạnh,5.65,Yến Lê,11/05/2026,1975
+83599af6-5d01-455f-a7fd-64c4a334058a,Quý cô Linh Hoàng,445145955228,0808340481,maijane@example.net,"99 Dương Tổ, JohnPhường, 928360",Khỏe mạnh,11.58,Chị Hương Đặng,13/04/2026,1995
+a6499cdc-507b-4072-a5e5-8f345df06e8c,Anh Huy Vũ,437877031459,0950189897,johnmai@example.com,"02 Đặng Đường, JohnQuận, 881023",Huyết áp cao,5.62,Quý cô Thành Lê,10/05/2026,1939
+8ccc9cea-109f-48ee-b5a4-720058f0dd23,Quý cô Hương Trần,401952248710,0320014656,phoang@example.net,"8 Đặng Hẻm, JaneHuyện, 130039",Tim mạch,5.31,Quang Hoàng Bùi,15/01/2026,1959
+a4704d48-5128-49b1-b8ed-e0ca20156a72,Chị Ánh Bùi,779808281647,0927208934,johnnguyen@example.com,"1 Jane Đường, Thành phố JohnXã, 791812",Huyết áp cao,3.86,Hà Thế Bùi,18/02/2026,2005
+8d03f17a-f4d3-45c1-a293-19fa3240d7a1,Nhật Bảo Bùi,439431968067,0929842057,maijane@example.com,"6 Lê Tổ, Thị xã JohnHuyện, 527252",Tiểu đường,3.95,Bà Hồng Nguyễn,26/02/2026,2008
+7ba24588-4d56-4a3d-b4e7-069aa4540937,Thành Dương,672674496340,0828987490,tvu@example.org,"JaneHuyện, 09 Trần Làng, 823971",Tiểu đường,6.34,Bà Phương Nguyễn,01/04/2026,1945
+3f779cae-7318-496d-8479-06121f5d988f,Bà Nhật Mai,245659118677,0553935843,zbui@example.net,"144 Nguyễn Ngõ, Huyện JaneThành phố, 294982",Huyết áp cao,8.67,Bảo Mai Hoàng,10/03/2026,1987
+7eb162f1-4806-4804-8cf0-374c0c74dc0f,Quý cô Ánh Bùi,635278411355,0337797823,dangjohn@example.net,"7 Jane Đường, Huyện JanePhường, 740456",Khỏe mạnh,5.48,Bà Hà Phạm,24/01/2026,1950
+64d6dfbf-18c0-4e2b-b99f-070420f0156a,Cô Khoa Vũ,423706498151,0510836300,dangjohn@example.net,"4 Bùi Khu, JohnPhường, 998369",Khỏe mạnh,11.57,Anh Thế Hoàng,09/04/2026,1962
+7d66971e-8847-4c56-827c-9f8cd40ac5e9,Bà Hà Mai,764822398110,0576386119,yvu@example.com,"722 Jane Đường, JaneThị xã, 836009",Tiểu đường,4.94,Cô Lâm Lê,22/04/2026,1985
+30d73df7-1c22-4cea-b355-56a5f2bd92f2,Khoa Đặng,150151916160,0799736762,zbui@example.org,"0 Vũ Ngõ, Huyện JaneQuận, 442674",Tim mạch,6.31,Duyên Bùi,12/05/2026,1992
+ae455cc6-b88e-430f-9e1e-994ac5a11f5c,Cô Mai Lê,549574284274,0774208750,janele@example.net,"886 John Tổ, JaneQuận, 706298",Huyết áp cao,10.49,Chị Xuân Trần,26/02/2026,1961
+b6d1f6bb-f48f-409c-89a2-24410ac4de85,Bác Thành Nguyễn,908856852701,0577529368,dangjohn@example.net,"69 Mai Hẻm, Thành phố JohnPhường, 795530",Tim mạch,10.03,Huy Đức Nguyễn,02/01/2026,1970
+edd97a1a-fa58-4b27-8ce3-e7c3f6eab3a0,Hạnh Nguyễn,271777700804,0899380404,janemai@example.net,"221 John Số, Huyện JohnThị xã, 307928",Tim mạch,3.88,Nhật Mai Trần,20/06/2026,2000
+9165f2ed-4c63-4e95-825f-55430997623a,Chị Mai Bùi,191489508542,0517629383,maijohn@example.net,"5 Lê Hẻm, JohnXã, 276925",Tim mạch,4.71,Nhiên Hoàng Nguyễn,10/06/2026,1997
+1634725b-53f3-4073-83e9-6ef46d7df5d0,Hưng Hoàng,769685791954,0949368481,buijane@example.org,"17 John Số, Thị xã JohnXã, 583229",Tim mạch,8.62,Hải Trần,01/04/2026,1954
+afa28559-67c9-4204-a8e3-33b64e8adc4b,Bảo Bùi,385476277778,0911490307,jane08@example.org,"04 Jane Khu, Huyện JaneThị xã, 296219",Tiểu đường,9.09,Cô Vi Dương,25/06/2026,1985
+89628f6e-929c-43b3-b3c0-8bf18167999f,Nhật Dương,782014766113,0565061900,lejane@example.net,"21 Đặng Ngõ, JaneHuyện, 724517",Huyết áp cao,5.14,Ông Hoàng Nguyễn,23/04/2026,1995
+58330b30-6c77-4e95-8b98-1ccd12b2102d,An Thế Vũ,729144521863,0370412856,nguyenjohn@example.com,"6 Bùi Số, JaneHuyện, 849341",Khỏe mạnh,6.1,Cô Hồng Mai,15/04/2026,1944
+ba54e920-2099-4180-8762-3997649f7d88,Quý cô An Dương,922233591879,0801181338,jane04@example.org,"196 Hoàng Đường, JohnQuận, 159777",Tiểu đường,5.19,Bác Dũng Hoàng,07/01/2026,1976
+b40a9181-ac09-4db7-9908-6e477249f62c,Hà Hữu Hoàng,253982910660,0866440293,tranjohn@example.org,"66 Jane Tổ, Thành phố JohnHuyện, 840961",Huyết áp cao,11.45,Khoa Văn Trần,12/01/2026,1990
+e134edfc-9777-4f10-b2d2-393f8e85140d,Chị Hương Nguyễn,357111691543,0959917791,janele@example.com,"34 Jane Dãy, JohnThành phố, 789061",Tim mạch,4.13,Khoa Xuân Dương,17/02/2026,1941
+a58e83dd-548c-4d84-b40d-e04941476506,Phương Phạm,668510492072,0764986665,jane40@example.com,"273 John Dãy, Huyện JaneQuận, 391932",Tim mạch,5.85,Thảo Bùi,27/06/2026,1948
+b42a2d93-9aba-4f15-b214-90623e1a963e,Quý cô Khoa Trần,871343658263,0548471842,nguyenjane@example.com,"06 John Số, JohnHuyện, 512499",Khỏe mạnh,3.62,Khoa Đặng,04/01/2026,1979
+95831d58-ef4c-4119-8da5-d39b42c21797,Hạnh Phạm,145833870041,0941622064,johnvu@example.org,"93 John Khu, JaneHuyện, 801995",Huyết áp cao,11.47,Vân Lê,12/06/2026,1980
+d1682e09-f1f7-4904-9307-5157d8c128e7,Yến Vũ,640770161429,0835712626,janemai@example.net,"184 Trần Khu, JohnXã, 721756",Khỏe mạnh,4.92,Anh Mai Phạm,21/05/2026,1991
+49646b96-fa3c-4628-8926-21df465568b7,Bác Vũ Nguyễn,598355099059,0323015039,dangjohn@example.com,"94 Jane Dãy, Thành phố JohnHuyện, 943749",Huyết áp cao,4.51,Phương Lê,19/01/2026,1959
+8d7dd772-608e-4f5c-a117-727067c0518b,Chị Hạnh Vũ,162263735464,0763715969,ndang@example.org,"463 Bùi Dãy, JohnHuyện, 374140",Tim mạch,10.7,Hải Mai Bảo Đặng,08/05/2026,1946
+d9b59f84-edc3-41c3-adea-2d2d086c405f,Dương Vũ,606344960434,0323177409,janeduong@example.net,"JohnThành phố, 646 Phạm Hẻm, 220905",Huyết áp cao,9.8,Quý cô Thành Phạm,30/05/2026,1955
+658e54a2-9879-4f35-b471-99869d264599,Nhật Tấn Nguyễn,317970398408,0936577110,johnhoang@example.net,"7 Jane Số, Huyện JaneQuận, 748012",Khỏe mạnh,11.97,Anh Mai,02/01/2026,2002
+5c238d8d-71da-45b9-8eea-9db8f165d779,Bà Thành Phạm,555519361862,0552068595,johnhoang@example.com,"051 Hoàng Hẻm, JaneThành phố, 599256",Huyết áp cao,11.79,Thành Đức Đặng,25/06/2026,1947
+926bffa5-3e24-4fbf-ba69-8cd2fe2390f3,Hà Nguyễn,742611690957,0347402290,phamjohn@example.com,"965 John Dãy, Huyện JohnThành phố, 879139",Khỏe mạnh,6.98,Yến Dương,06/03/2026,1972
+cdd7f460-6140-47d3-9ec4-ea48d773f98d,Bà Duyên Dương,107643946779,0702689933,johnvu@example.net,"1 Dương Số, Quận JohnThị xã, 180350",Tim mạch,10.1,Nhật Dương,06/01/2026,1954
+f166cdcf-762c-4fbc-ba2a-a7baf3f81c31,Nam Mai Lê,321697770734,0826377677,nguyenjohn@example.com,"18 Jane Số, JohnThành phố, 710353",Tiểu đường,6.66,Quý cô Kim Vũ,17/05/2026,1944
+98049562-8972-4bbd-8ff2-b1c4e53f9644,Tùng Mai Bảo Vũ,658792013949,0906966556,johnbui@example.com,"132 Jane Số, JohnPhường, 988742",Tiểu đường,7.63,Chị Phương Mai,04/04/2026,1983
+eba900e1-6a7d-4d96-8ba1-72331ac3bf31,Hương Vũ,159171091758,0376051077,mle@example.net,"290 Jane Làng, JaneXã, 862462",Tiểu đường,10.25,Quý cô Yến Hoàng,18/04/2026,1982
+6d268b37-8f52-42d3-94bb-bcf828fea761,Vi Đặng,744878432781,0532515170,johnle@example.org,"89 Nguyễn Làng, Thị xã JaneXã, 299055",Huyết áp cao,7.52,Minh Tấn Bùi,30/03/2026,1960
+dcd5bfae-abb3-46a7-8329-97801d2c2721,Ông Huy Vũ,302676849059,0511977640,janehoang@example.com,"6 Jane Khu, JanePhường, 473814",Huyết áp cao,3.51,Dương Đặng,26/04/2026,1988
+6c4c450b-623a-40fc-9326-7d25234b4562,Lan Mai,573486178300,0891405721,xbui@example.net,"JaneQuận, 56 Phạm Tổ, 496735",Khỏe mạnh,4.94,Kim Dương,18/05/2026,1959
+2ad11fe8-7d1b-495e-b1a0-449dd703262f,Vi Phạm,730660244091,0959845733,janevu@example.com,"24 John Tổ, Quận JohnThành phố, 701078",Tiểu đường,6.08,Bác Tú Đặng,27/02/2026,1965
+7321a8b2-0840-405a-bfd2-f491dff389aa,Chị Vi Đặng,458653212577,0301499796,johnle@example.com,"Thị xã JaneThành phố, 3 John Tổ, 887484",Huyết áp cao,8.59,Cô Nhật Mai,02/02/2026,1995
+4aea1b8f-b43c-4e0a-ba9f-c10e52daf681,Chị Ngọc Trần,724958062753,0971310855,janebui@example.net,"2 Trần Dãy, Thị xã JohnHuyện, 325264",Tiểu đường,7.29,Chị Bảo Đặng,20/03/2026,2005
+b1d81887-4739-4c7b-bff3-0c8d83ff3e96,Nhật Mai Bảo Hoàng,273955065366,0866244128,johnnguyen@example.org,"89 Jane Khu, Quận JohnThị xã, 472870",Khỏe mạnh,6.92,Bà Khoa Dương,20/01/2026,1935
+75a72686-d632-4d31-88ac-ffcfa04d4d14,Thành Tấn Phạm,477099221327,0837250074,jane47@example.com,"695 Phạm Hẻm, Thị xã JaneQuận, 755190",Khỏe mạnh,10.64,Kim Trần,21/05/2026,1995
+6de21429-3bf0-49c1-8156-e501b30e96e8,Khoa Văn Đặng,696443736268,0899174901,janenguyen@example.net,"582 Jane Hẻm, Thị xã JaneHuyện, 773803",Tim mạch,11.8,Chị Vi Trần,13/03/2026,1935
+61fa01ba-231a-47c7-8c9b-ff5ce1887eaf,Thành Xuân Lê,997202488879,0988582855,lejohn@example.net,"84 Vũ Đường, Thành phố JohnXã, 414164",Khỏe mạnh,4.53,Vân Dương,06/05/2026,1936
+99db1302-8dab-46d3-bf87-dfc2159152f2,Linh Nguyễn,399633848859,0721519835,dle@example.org,"262 John Số, Huyện JohnHuyện, 148529",Tiểu đường,9.44,Quang Tấn Bùi,30/05/2026,1963
+1149d096-965d-444f-8445-c1a812af97e4,Quang Thị Dương,632234934610,0787884867,vujohn@example.net,"843 Phạm Ngõ, JaneThành phố, 353575",Tiểu đường,5.3,Nhật Mai Bảo Dương,04/05/2026,1940
+ae59aa52-a65b-422b-95a3-86d9c362a810,Chị Dương Nguyễn,536717540078,0573115099,dangjane@example.org,"2 Phạm Dãy, JaneHuyện, 433369",Tim mạch,3.89,Quý ông Bảo Dương,25/01/2026,1967
+44cdbfdd-df9b-441e-87f7-bda1bff15840,Chị Ánh Trần,137337221898,0579652546,vujohn@example.com,"776 Vũ Tổ, JaneXã, 872058",Tim mạch,9.17,Khoa Phạm,14/02/2026,1993
+0b461173-00a8-4473-8242-5912bda3c162,Chị Khoa Hoàng,171552904304,0928783498,onguyen@example.org,"401 John Số, Thị xã JohnPhường, 144396",Khỏe mạnh,3.84,Quý cô Khoa Nguyễn,06/06/2026,1999
+f43e8c48-0bc1-49e5-bb3d-f0638409c5ea,An Hoàng,840836444836,0356305091,jane76@example.com,"5 John Tổ, JaneThành phố, 247883",Tim mạch,6.49,Hà Bảo Phạm,05/01/2026,1977
+a2cd1590-58af-493c-8aa2-b4c93ba5bd76,Lan Hoàng,651627451407,0978483571,hoangjane@example.org,"600 Jane Ngõ, JohnPhường, 726920",Tiểu đường,7.56,Quang Dương,21/04/2026,1986
+f6d70248-a995-4cc3-af5b-09a60ff1c51f,Phương Thị Nguyễn,505427699943,0990780098,jane57@example.net,"5 John Hẻm, JohnHuyện, 450720",Khỏe mạnh,6.19,Quý cô Lan Hoàng,30/05/2026,1978
+769de1e3-4eed-4124-b3b0-d6763527a5c8,Khoa Phú Phạm,865178148765,0734537382,lejane@example.org,"61 Nguyễn Dãy, JohnThành phố, 594604",Tim mạch,3.54,Chị Ngọc Nguyễn,06/06/2026,1956
+030f9be9-1f17-4f93-a3c9-7a1ecb371d97,Cô Ánh Dương,665272367920,0769090610,dduong@example.org,"014 Trần Dãy, JaneThành phố, 330755",Tiểu đường,4.07,Nhiên Mai Bảo Lê,10/01/2026,1953
+6ee35607-92ea-4324-ac93-e5962b015723,Hà Trần,531147417176,0775961176,jane82@example.org,"9 Bùi Số, JaneQuận, 919937",Tim mạch,5.67,Anh Mai Bảo Hoàng,23/03/2026,1993
+cc152a1b-e278-4642-a484-e035330faaa3,Cô Lan Vũ,312336710053,0360661099,jane82@example.org,"9 Đặng Số, JaneThành phố, 851853",Tim mạch,7.27,Hà Xuân Hoàng,21/02/2026,2000
+ead18464-ca8e-458c-90f8-1063889fe107,Bà Phương Lê,515339020166,0593246560,johntran@example.com,"088 Hoàng Số, JaneThành phố, 430462",Tim mạch,11.58,Bác Châu Lê,15/02/2026,1988
+86c5547c-051a-4039-b803-dcee9a069295,Châu Phạm,356416319023,0810531785,wduong@example.org,"231 Jane Ngõ, Huyện JanePhường, 191092",Tiểu đường,6.05,Chị Vi Nguyễn,31/01/2026,1962
+cab63107-6fd6-4b3a-b2dd-9456bb7b6c05,Trung Hải Bùi,860903228579,0922585455,john96@example.com,"6 Phạm Làng, JohnThành phố, 780859",Tim mạch,11.3,Bà Ánh Phạm,06/03/2026,1984
+58c88c48-3ced-4d1f-93eb-22c9beced21a,Hải Mai Đặng,920239097586,0756258825,john86@example.net,"0 John Dãy, JaneQuận, 104130",Tim mạch,4.14,Bà Kim Trần,10/06/2026,1996
+93fb71d0-dd32-4d9c-89ea-356a7abfcebf,Anh Nam Mai,313875368409,0703970102,tle@example.com,"8 John Tổ, JaneThị xã, 158926",Tiểu đường,6.01,Yến Dương,09/02/2026,1940
+b27b7bb4-68c6-40b2-b0a2-cee8f9722cc1,Quý cô Kim Vũ,790345743626,0349882471,ehoang@example.com,"429 Lê Làng, JohnThị xã, 900994",Tiểu đường,8.73,Chi Phạm,16/01/2026,1967
+4ef03f80-1d91-4e39-9801-4004793bed1b,Tú Mai Trần,636602767863,0854843591,lejohn@example.net,"69 John Đường, JaneHuyện, 623395",Huyết áp cao,4.78,Ngọc Mai,14/02/2026,1947
+6319629b-d73e-4bb9-8f9c-a17b8db8dadf,Phương Thị Vũ,633878539441,0555554712,dangjane@example.net,"25 Jane Ngõ, JohnQuận, 943300",Khỏe mạnh,7.94,Hạnh Xuân Mai,13/05/2026,1967
+d2938e6e-ff4d-4930-b3b0-fb536f75ee8a,Yến Trần,902234258723,0399534948,johnhoang@example.net,"2 Hoàng Hẻm, JanePhường, 346592",Khỏe mạnh,10.98,Khoa Bảo Mai,01/06/2026,1947
+de12dbf1-493d-4196-8926-a02119da8262,Hạnh Quang Phạm,872362476154,0842080180,john06@example.net,"5 Jane Làng, Huyện JohnHuyện, 592551",Tiểu đường,7.78,Vân Phạm,13/06/2026,2001
+af527666-b239-49f4-9bb5-46457ddac1b6,Ông Châu Nguyễn,160907722265,0717286614,lejane@example.org,"61 John Dãy, JohnHuyện, 738979",Tiểu đường,4.01,Hưng Đặng,07/02/2026,1976
+d6441a9d-3362-4476-953a-e57fe00bd534,Bảo Bùi,951323396318,0873185008,gdang@example.com,"1 Jane Dãy, JaneQuận, 132951",Huyết áp cao,9.35,Trung Hoàng,09/03/2026,1997
+e4fd6c34-d670-4a21-a9dc-073e5820b3f2,Chị Nhật Lê,123388635004,0369870360,john68@example.com,"054 Bùi Hẻm, JaneHuyện, 527190",Tiểu đường,6.95,Anh Khoa Hoàng,29/04/2026,1939
+b676291d-4e32-4b4b-b168-c605ce1a1669,Chị Vi Phạm,251343094815,0850456225,janedang@example.net,"2 John Khu, Thành phố JaneThị xã, 683525",Huyết áp cao,7.2,Dũng Tấn Vũ,20/02/2026,1982
+e4729be5-f3c2-444a-b60a-3dcca7f77451,Quý cô Lan Dương,939104884966,0987431349,dangjane@example.com,"115 Trần Tổ, JohnXã, 817164",Khỏe mạnh,11.1,Ông Quang Bùi,08/06/2026,2005
+b69f5eab-b9ff-4c29-97d9-cbb0309e47ba,Vũ Xuân Lê,326524720026,0325062298,vdang@example.net,"507 John Dãy, JohnPhường, 498248",Huyết áp cao,6.78,Khoa Hoàng Hoàng,24/04/2026,2004
+1e26ed31-d9e9-4758-b6b9-04364b46ef33,Nhật Vũ,514984753772,0338214405,jane05@example.net,"094 Lê Khu, JaneThị xã, 425947",Tiểu đường,4.94,Cô Nhật Lê,01/06/2026,1945
+a18b5d15-5527-4407-bcd2-192f14b00f62,Chị Thảo Dương,270837487907,0938581840,ntran@example.org,"60 Bùi Dãy, Quận JaneHuyện, 875897",Tiểu đường,11.03,Quý cô Dương Lê,22/05/2026,1936
+e45a87e8-039a-4ed5-b337-b2615f8392d5,Cô Khoa Bùi,590559116557,0934620549,vduong@example.net,"934 Jane Dãy, Huyện JohnXã, 787265",Huyết áp cao,9.21,Bác Tú Phạm,25/06/2026,1936
+303cb04b-c007-4336-9bf7-dda17d7c59a5,An Quang Mai,431614572348,0931924298,vmai@example.org,"761 Nguyễn Ngõ, JohnXã, 852494",Tim mạch,8.52,Vi Phạm,15/03/2026,1966
+797209c0-40b3-44f8-8c1a-b2c71fa3ed1f,Chị Thành Mai,663553413711,0524541079,johnvu@example.org,"8 Vũ Khu, Huyện JanePhường, 284787",Tiểu đường,6.19,Cô Khoa Vũ,11/03/2026,1976
+290e3e89-4b9c-42f4-a8e5-c8cdb4146e4a,Chị Nhật Hoàng,646535588407,0889236414,qdang@example.com,"7 John Số, JaneQuận, 408308",Khỏe mạnh,3.65,Hải Dương,20/01/2026,1963
+0a190939-dfc7-4b26-acb9-41fcd02c75f9,Cô Hồng Lê,366286285455,0371109242,john25@example.net,"901 Jane Khu, Quận JaneThành phố, 551464",Tiểu đường,8.94,Lâm Nguyễn,14/05/2026,1993
+6bf7240f-ccc6-4fed-ba6e-43d0d9c59cd9,Chị Kim Mai,558252344207,0795451647,sle@example.net,"7 Dương Hẻm, JohnXã, 485063",Tiểu đường,3.71,Bảo Hải Mai,08/05/2026,1957
+de4b061e-b45e-4463-832a-09e05071e5f0,Quý cô Duyên Phạm,377667368971,0893331366,hoangjohn@example.net,"5 John Dãy, Thị xã JaneQuận, 390448",Tiểu đường,11.9,Nhiên Văn Hoàng,24/02/2026,1948
+8ced4707-3903-4b65-81c6-1eeb0ce3c8c8,Vũ Mai,603821269810,0775629511,nbui@example.org,"78 John Ngõ, JaneXã, 120977",Huyết áp cao,3.54,Tùng Thế Đặng,03/06/2026,1997
+a335b2c8-9e7b-4e95-b692-641a9aad10ce,Vân Mai,702151075422,0956397728,jane09@example.net,"986 Bùi Tổ, Thành phố JanePhường, 699440",Khỏe mạnh,8.99,Quang Văn Vũ,09/01/2026,1963
+23f47a55-7e0f-40b2-aa06-1609e599bd3c,Thành Văn Hoàng,405614295819,0533788421,dangjane@example.org,"1 John Hẻm, JohnThị xã, 410950",Tiểu đường,10.49,Bà An Đặng,23/05/2026,1962
+6ecca931-ef70-4d01-8da0-3d880c6f3051,Nhật Quang Vũ,624590856054,0915579446,ihoang@example.net,"14 Đặng Khu, JaneHuyện, 468072",Huyết áp cao,6.93,Hạnh Trần,17/06/2026,1952
+ef7db821-bca0-458e-b63d-65d5505c7527,Cô Lan Đặng,630929239866,0894591811,jane35@example.com,"16 Nguyễn Làng, JaneHuyện, 520620",Khỏe mạnh,6.66,Bác Dũng Nguyễn,05/01/2026,1975
+ab95c72f-0d95-4af5-a534-21bc6180b78a,Thành Đặng,821155848981,0503519783,qduong@example.net,"18 John Làng, JaneThành phố, 255513",Khỏe mạnh,11.78,Hà Thế Lê,17/03/2026,1957
+f9cf8499-c9c1-4d45-b4ea-6b976aa415b5,Trung Đức Dương,612889577403,0376208631,buijane@example.com,"86 Dương Dãy, Quận JaneThị xã, 308416",Khỏe mạnh,5.28,Nhật Vũ,24/01/2026,1969
+4773e66a-6db2-4020-8a67-01436090103c,Hồng Hoàng,697088359360,0740668899,lejohn@example.net,"8 John Dãy, Quận JaneThành phố, 837026",Tiểu đường,4.15,An Mai Bảo Trần,22/03/2026,1970
+1789be63-6746-4743-897b-303d8b074d1a,Ánh Phạm,922562788445,0344154515,janenguyen@example.org,"40 Bùi Dãy, Thành phố JaneThị xã, 393525",Huyết áp cao,4.61,Cô Thảo Nguyễn,09/06/2026,1980
+cd8565ce-83a9-4235-9ffd-4015c53f1db3,Chị Thành Dương,200054260909,0318976182,hoangjane@example.org,"1 Đặng Số, JaneThị xã, 282696",Khỏe mạnh,5.12,Nhiên Mai Dương,11/01/2026,1961
+8ede9b46-407d-4aff-8b51-a9112d90e4ee,Hải Mai Bảo Hoàng,151356452940,0986699669,jane09@example.com,"7 John Dãy, Thị xã JaneQuận, 747217",Tiểu đường,11.3,Hạnh Quang Vũ,24/02/2026,1970
+61a451ff-700b-4b43-ad3b-9d13c3e90323,Ông Nam Dương,143426060193,0329130065,jane73@example.net,"8 John Ngõ, JaneThành phố, 909367",Tim mạch,7.89,Quý cô Xuân Lê,28/01/2026,1956
+9dec2b83-3885-4f7e-af1a-25a829344e15,Kim Hoàng,256731795118,0700088050,nnguyen@example.org,"142 Jane Số, Quận JohnThành phố, 390953",Khỏe mạnh,8.97,Kim Mai Bảo Trần,14/01/2026,1960
+7c6166df-515a-4b43-b189-1f48e66e2c11,Trung Đặng,354772640927,0888257921,janemai@example.net,"1 Jane Hẻm, JaneThành phố, 301211",Khỏe mạnh,7.16,Hưng Mai Bảo Nguyễn,22/01/2026,1956
+14fc3a5d-9b4b-4377-a542-deb92cff45f8,Bà Lâm Mai,466953246172,0572480938,johnduong@example.org,"06 Nguyễn Đường, JaneThị xã, 306898",Tim mạch,8.45,Khoa Hoàng Phạm,08/04/2026,1962
+5d264b1b-6593-4659-972e-8c6882aa5c46,Cô Bảo Mai,422191669035,0753923411,john15@example.net,"6 Hoàng Ngõ, Huyện JanePhường, 663933",Khỏe mạnh,4.71,Anh Vũ Dương,11/04/2026,1958
+635a11f2-5c7a-483d-8a9d-2704e860bcb1,Nhật Mai,554162033047,0389962989,jane30@example.net,"7 John Số, JaneHuyện, 867278",Tiểu đường,4.14,Anh Dũng Bùi,27/03/2026,1979
+83b8fa05-13bc-4dc6-bae0-acdb2a6524af,Anh Trần,370447285761,0553032972,xle@example.org,"96 Trần Làng, JohnQuận, 114905",Tim mạch,4.64,Minh Trí Hoàng,26/04/2026,1960
+833c8f55-a129-4fa2-a27d-4660293fc266,Hưng Quang Đặng,105781430225,0911087460,jane03@example.net,"70 Trần Ngõ, JohnPhường, 402024",Khỏe mạnh,8.59,Khoa Phạm,04/06/2026,1955
+2e8ff5a8-c47a-4b7e-9209-383b95284c0a,Cô Xuân Bùi,138375651852,0318878196,duongjane@example.net,"38 Đặng Ngõ, Thị xã JaneThành phố, 400278",Tim mạch,6.12,Bà Khoa Bùi,09/05/2026,1997
+8a0ea57a-9a7d-409d-a6e8-790b215d3b1f,Bà Nhật Trần,577606914808,0770867975,oduong@example.com,"009 Bùi Số, Huyện JohnQuận, 237061",Tiểu đường,11.48,Hạnh Mai Lê,21/03/2026,2006
+b58ac738-0166-4221-b063-ae7f41ff81d1,Cô Nhật Vũ,687307238889,0736791188,phamjane@example.org,"72 Vũ Số, JaneHuyện, 226333",Tim mạch,7.48,Bà Duyên Mai,22/03/2026,1951
+7b8301cf-8ebc-4d7e-88a6-5b858d56bff6,Quang Thế Dương,183044172225,0736726860,janeduong@example.org,"91 Bùi Khu, Huyện JohnXã, 633599",Tim mạch,3.92,Ông Tú Vũ,04/05/2026,2001
+d2c0dec2-1751-44d7-8deb-2696015aba1d,Quang Phú Vũ,720302450410,0367399532,maijane@example.com,"426 Jane Đường, Thị xã JohnXã, 714967",Khỏe mạnh,5.6,Hoàng Bùi,02/06/2026,1947
+b2cd9a0a-840c-4cb0-82b3-43849979cf26,Cô Yến Mai,674011427975,0881209093,jane02@example.org,"53 Jane Làng, JanePhường, 683280",Huyết áp cao,7.38,Ông Anh Mai,09/03/2026,1984
+46c937e0-d0c5-4550-b69a-053958f42098,Thành Hải Lê,573436689653,0972391833,tle@example.com,"93 John Dãy, Quận JohnQuận, 523438",Huyết áp cao,10.36,Phương Nguyễn,13/05/2026,1936
+dcad8ec2-963a-4333-a582-95dc75f1c654,Phương Văn Vũ,444437133846,0388897839,jane73@example.net,"Thị xã JohnPhường, 6 Mai Khu, 390931",Huyết áp cao,8.64,Cô Lan Phạm,02/03/2026,1970
+92ded495-e4f1-48e8-b7f3-f32b5a81762a,Bảo Phạm,676969717622,0912289152,janenguyen@example.net,"30 Jane Khu, Thành phố JaneThành phố, 741227",Tim mạch,11.02,Ông Tùng Mai,06/04/2026,2003
+e5a1c6e4-e188-4146-bc40-a3d4e5eb4549,Vân Mai,906414925046,0905278838,hpham@example.net,"73 Jane Hẻm, JaneThị xã, 100027",Huyết áp cao,7.15,Khoa Trần,11/05/2026,2005
+19ca9c1b-94bc-447a-a122-318935f3de4a,Yến Phạm,122239220088,0942081560,lejane@example.org,"744 Đặng Ngõ, Huyện JohnHuyện, 867734",Tim mạch,9.01,Bác Nam Trần,06/06/2026,1971
+db370ca7-6ea5-4341-8e2a-c3ff3c5dba42,Lan Phạm,301045672953,0907645022,johnpham@example.net,"9 John Dãy, JaneThị xã, 293104",Tiểu đường,6.53,Quý cô Duyên Mai,20/02/2026,1999
+8eb7c306-8f73-498e-9c3d-0d5f5c6801d6,Khoa Mai Bảo Đặng,623809360314,0943871598,lejohn@example.org,"795 John Dãy, JohnXã, 121507",Tim mạch,11.69,Hoàng Nguyễn,23/03/2026,1991
+679f2f42-9256-4707-9cc0-5b67a19b224a,Thành Hữu Mai,366228343413,0324634833,janepham@example.com,"4 Mai Hẻm, Quận JohnXã, 700790",Huyết áp cao,9.4,Cô Hà Bùi,09/05/2026,1982
+b360dfaa-be6e-4d47-b0c0-804b406bf02d,Cô Phương Trần,341489978127,0503056684,stran@example.net,"80 Jane Số, Thành phố JaneThị xã, 139751",Khỏe mạnh,11.4,Dương Dương,26/01/2026,1989
+075072d6-2bac-4712-96a9-19e886d895e5,Bà Hạnh Hoàng,612000159231,0537998816,janevu@example.com,"17 Vũ Tổ, JohnQuận, 848830",Tiểu đường,7.64,An Trần,13/03/2026,1979
+4db6f475-27dd-4ac4-8282-b6e46986305a,Bảo Phú Dương,643640822988,0548805583,jnguyen@example.net,"5 Bùi Ngõ, Quận JaneXã, 638281",Tiểu đường,3.82,Phương Dương,19/05/2026,1954
+d413c850-63c4-476d-a55f-a725bcb3c168,Thành Nguyễn,392074796231,0566488014,vujane@example.org,"1 Jane Hẻm, Quận JohnXã, 538355",Huyết áp cao,6.21,Anh Quang Hoàng,30/01/2026,1992
+05aa5eab-88f3-47ea-b83f-52740cb4afe1,Huy Xuân Hoàng,561453975749,0768137662,janele@example.net,"987 Phạm Hẻm, JanePhường, 758988",Tiểu đường,7.18,Phương Mai Bảo Lê,16/04/2026,1952
+e54c8739-3133-439e-ae7d-952b785b8a07,Chị Hải Hoàng,676872031592,0908119539,johnle@example.org,"98 Phạm Dãy, JaneQuận, 156521",Tiểu đường,7.99,Lâm Lê,12/04/2026,1952
+a3760c2d-7b31-4cdc-80d9-1a8e1f44aa88,Tú Hoàng,209524297395,0530581778,sduong@example.com,"113 Mai Tổ, JohnHuyện, 163840",Tiểu đường,9.74,Dũng Nguyễn,08/04/2026,1942
+56a2d49d-9e5f-4273-af9a-116817661795,Duyên Trần,942114137381,0979749077,xle@example.org,"4 John Làng, Thị xã JohnHuyện, 926124",Huyết áp cao,4.61,Anh Tú Dương,06/02/2026,1956
+59008d65-8b2a-4759-afc6-c4e691135d7e,Chị Phương Dương,180260945627,0577272798,jane28@example.net,"7 John Hẻm, Huyện JohnXã, 839521",Tiểu đường,9.34,Hà Dương,12/04/2026,1957
+8d2cfe83-c407-4654-bf5f-61aaaee7c7a5,Hoàng Trần,455757419487,0535242806,hoangjane@example.net,"76 John Đường, Quận JohnThị xã, 819484",Tiểu đường,8.82,Quang Mai Bảo Hoàng,12/02/2026,1979
+03599c6d-1224-4bd2-b7c4-b3ee9b1fc6d1,Khoa Tấn Bùi,545887885227,0322947900,rduong@example.com,"554 Bùi Hẻm, JaneXã, 273301",Tim mạch,11.65,Bác Anh Nguyễn,13/04/2026,1999
+a0154d65-91ed-454a-bfae-ef01a8290f3c,Khoa Dương,366008808581,0881674858,john09@example.com,"888 John Hẻm, Thành phố JanePhường, 326054",Tim mạch,10.96,Khoa Nguyễn,16/02/2026,1984
+60042231-36c3-4e85-8bae-295e902a405c,Quý ông Anh Phạm,508925701422,0589998018,hoangjohn@example.org,"Thị xã JaneThành phố, 9 Bùi Số, 826885",Khỏe mạnh,4.61,Dương Nguyễn,31/01/2026,1996
+e3be7ca0-5df9-44fb-83d6-43ed236eb832,Quý ông Nhiên Đặng,407741140218,0740470461,john81@example.com,"Quận JohnXã, 32 Dương Hẻm, 652765",Tiểu đường,7.15,Tùng Văn Nguyễn,18/06/2026,1948
+3a0a2b59-c538-4872-9eaa-543e1edbbe71,Quý ông Hoàng Lê,122805134075,0341792508,vujohn@example.org,"3 Jane Làng, Huyện JaneHuyện, 612491",Khỏe mạnh,9.95,Cô Xuân Trần,25/05/2026,1942
+4336ffe5-6631-46a7-8c53-b74c0c9fa6e6,Anh Bảo Dương,712199358322,0585266878,lejohn@example.net,"89 Dương Dãy, JohnXã, 267685",Khỏe mạnh,9.04,Ông Minh Bùi,24/03/2026,1994
+521be8c2-30c3-4f8a-992a-b43d5d822e3a,Phúc Phú Mai,565858387254,0845380816,john16@example.org,"8 Dương Số, JanePhường, 965122",Tim mạch,5.6,Ánh Hoàng,02/04/2026,1958
+bd717da3-3581-4632-94f5-df7005d2d205,Quý cô Hà Đặng,532664268490,0900674916,johnbui@example.net,"73 John Khu, JaneHuyện, 751229",Tiểu đường,6.15,Hồng Phạm,08/05/2026,1970
+637e3f94-110c-4d92-8222-305df1f71605,Cô Vi Mai,608538783608,0939576921,john05@example.org,"765 Mai Dãy, JohnQuận, 947217",Tim mạch,5.41,Phúc Quang Đặng,18/03/2026,1938
+58c69158-04b4-4ac9-a831-7f0dbe9063fb,Ông Quang Mai,381964047404,0807552421,lejohn@example.org,"415 John Ngõ, JaneQuận, 282050",Huyết áp cao,10.7,Quý cô Hà Bùi,16/04/2026,2003
+2379c05f-a708-4280-b4ee-0b6721bbd183,Hoàng Mai,172035271202,0350053130,tranjohn@example.com,"JohnXã, 9 Jane Hẻm, 241793",Huyết áp cao,5.64,Lâm Vũ,21/01/2026,1953

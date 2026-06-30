@@ -1,0 +1,3 @@
+﻿trufflehog command not found on this machine, so repository secret-history scan was not executed.
+Recommended command after installing TruffleHog:
+trufflehog git file://. --only-verified
